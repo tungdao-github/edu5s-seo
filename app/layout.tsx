@@ -3,9 +3,8 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { AntdRegistry } from "@ant-design/nextjs-registry";
 import { ConfigProvider } from "antd";
-import Header from "./layout/header";
-import Footer from "./layout/footer";
 import AOSInit from "./components/aos";
+import AntMotionLayout from "./AntMotionLayout";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -13,6 +12,7 @@ export const metadata: Metadata = {
   title: "EDU5S - Nền tảng học trực tuyến",
   description:
     "EDU5S - Học mọi thứ, mọi lúc, mọi nơi với hàng trăm khóa học chất lượng cao từ các giảng viên hàng đầu.",
+  icons: "/Edu-5s.jpg"
 };
 
 export default function RootLayout({
@@ -37,9 +37,11 @@ export default function RootLayout({
             }}
           >
             <AOSInit />
-            <Header />
-            {children}
-            <Footer />
+            <AntMotionLayout>
+              {children}
+            </AntMotionLayout>
+            {/* {children} */}
+
           </ConfigProvider>
         </AntdRegistry>
       </body>

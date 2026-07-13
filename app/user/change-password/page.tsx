@@ -3,10 +3,8 @@
 import { Button, Form, Input, notification } from "antd";
 import Breadcrumb from "@/app/components/breadcrumb";
 import { LockOutlined } from "@ant-design/icons";
-// import { apiUserChangePassword } from "@/services/user";
-import { useState } from "react";
 import { apiUserChangePassword } from "@/app/services/user";
-// import { apiUserChangePassword } from "@/services/user";
+import { useState } from "react";
 
 const Page: React.FC = () => {
   const [api, contextHolder] = notification.useNotification();

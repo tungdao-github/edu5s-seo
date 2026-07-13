@@ -5,15 +5,12 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import { Quicksand } from "next/font/google";
 import { useEffect, useState } from "react";
-// import { IArticleListItem } from "@/services/typings";
-// import { apiArticleList } from "@/services/article";
+// import { IArticleListItem } from "@/app/services/typings";
+import { apiArticleList } from "@/app/services/article";
 import dayjs from "dayjs";
 import Link from "next/link";
 import { CalendarOutlined, EyeOutlined, ReadOutlined } from "@ant-design/icons";
 import { IArticleListItem } from "@/app/services/typings";
-import { apiArticleList } from "@/app/services/article";
-// import { IArticleListItem } from "@/test/services/typings";
-// import { apiArticleList } from "@/test/services/article";
 
 const quicksand = Quicksand({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"], display: "swap" });
 

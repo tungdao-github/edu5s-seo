@@ -1,14 +1,12 @@
 "use client";
 
+import { apiCategoryList } from "@/app/services/category";
+import { ICategory } from "@/app/services/typings";
 import { useStaggerAnimation } from "@/app/hooks/useGsapAnimation";
 import { Quicksand } from "next/font/google";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AppstoreOutlined } from "@ant-design/icons";
-import { ICategory } from "@/app/services/typings";
-import { apiCategoryList } from "@/app/services/category";
-// import { ICategory } from "@/test/services/typings";
-// import { apiCategoryList } from "@/test/services/category";
 
 const quicksand = Quicksand({ subsets: ["latin"], weight: ["500", "600", "700"] });
 

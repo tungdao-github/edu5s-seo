@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-// import { apiArticleList } from "@/services/article";
-// import { IArticleListItem } from "@/services/typings";
+// import { apiArticleList } from "@/app/services/article";
+// import { IArticleListItem } from "@/app/services/typings";
 import Breadcrumb from "../components/breadcrumb";
 import Link from "next/link";
 import dayjs from "dayjs";
@@ -10,8 +10,6 @@ import { CalendarOutlined, EyeOutlined } from "@ant-design/icons";
 import { Empty, Pagination, Spin } from "antd";
 import { IArticleListItem } from "../services/typings";
 import { apiArticleList } from "../services/article";
-// import { apiArticleList } from "@/test/services/article";
-// import { IArticleListItem } from "@/test/services/typings";
 
 const Page: React.FC = () => {
   const [articles, setArticles] = useState<IArticleListItem[]>([]);

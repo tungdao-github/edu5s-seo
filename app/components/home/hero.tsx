@@ -7,11 +7,9 @@ import "swiper/css/pagination";
 import { Quicksand } from "next/font/google";
 import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
-// import { apiCourseCount } from "@/services/course";
+import { apiCourseCount } from "@/app/services/course";
 import { SearchOutlined, PlayCircleOutlined } from "@ant-design/icons";
 import gsap from "gsap";
-import { apiCourseCount } from "@/app/services/course";
-// import { apiCourseCount } from "@/test/services/course";
 
 const quicksand = Quicksand({ subsets: ["latin"], weight: ["500", "600", "700"] });
 

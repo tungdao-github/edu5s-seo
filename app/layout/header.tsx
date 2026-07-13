@@ -1,10 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 
-// import { IUser } from "@/test/services/typings";
-// import { getUser } from "@/test/services/user";
-// import { IUser } from "@/services/typings";
-// import { getUser } from "@/services/user";
+import { IUser } from "@/app/services/typings";
+import { getUser } from "@/app/services/user";
 import {
   BookOutlined,
   CaretDownOutlined,
@@ -19,8 +17,6 @@ import { Quicksand } from "next/font/google";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { getUser } from "../services/user";
-import { IUser } from "../services/typings";
 
 const quicksand = Quicksand({
   subsets: ["latin"],

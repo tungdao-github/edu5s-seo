@@ -4,8 +4,8 @@
 import { useEffect, useState } from "react";
 import { IUser } from "../services/typings";
 import { getUser } from "../services/user";
-// import { getUser } from "@/services/user";
-// import { IUser } from "@/services/typings";
+// import { getUser } from "@/app/services/user";
+// import { IUser } from "@/app/services/typings";
 
 export function useAuth() {
   const [user, setUser] = useState<IUser | null>(null);

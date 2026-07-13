@@ -1,17 +1,13 @@
 "use client";
 
-// import { apiInstructorList } from "@/services/user";
-// import { IUser } from "@/services/typings";
+import { apiInstructorList } from "@/app/services/user";
+import { IUser } from "@/app/services/typings";
 import { Quicksand } from "next/font/google";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { UserOutlined, TeamOutlined } from "@ant-design/icons";
 import { Avatar } from "antd";
 import { useStaggerAnimation } from "@/app/hooks/useGsapAnimation";
-import { IUser } from "@/app/services/typings";
-import { apiInstructorList } from "@/app/services/user";
-// import { IUser } from "@/test/services/typings";
-// import { apiInstructorList } from "@/test/services/user";
 
 const quicksand = Quicksand({ subsets: ["latin"], weight: ["500", "600", "700"] });
 

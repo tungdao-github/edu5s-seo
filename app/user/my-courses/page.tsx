@@ -1,17 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-// import { apiMyEnrollments } from "@/services/enrollment";
-// import { IEnrollment } from "@/services/typings";
+import { apiMyEnrollments } from "@/app/services/enrollment";
+import { IEnrollment } from "@/app/services/typings";
 import Breadcrumb from "@/app/components/breadcrumb";
 import Link from "next/link";
 import { Empty, Progress, Spin, Tag } from "antd";
 import { BookOutlined, PlayCircleOutlined } from "@ant-design/icons";
 import dayjs from "dayjs";
-import { IEnrollment } from "@/app/services/typings";
-import { apiMyEnrollments } from "@/app/services/enrollment";
-// import { IEnrollment } from "@/test/services/typings";
-// import { apiMyEnrollments } from "@/test/services/enrollment";
 
 const STATUS_LABEL: Record<number, string> = { 0: "Đang học", 1: "Hoàn thành", 2: "Đã hủy" };
 const STATUS_COLOR: Record<number, string> = { 0: "processing", 1: "success", 2: "default" };

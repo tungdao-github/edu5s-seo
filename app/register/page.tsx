@@ -5,9 +5,7 @@ import { Button, Form, Input, notification, Radio } from "antd";
 import Breadcrumb from "../components/breadcrumb";
 import Link from "next/link";
 import { LockOutlined, MailOutlined, PhoneOutlined, UserOutlined } from "@ant-design/icons";
-import { apiRegister } from "../services/user";
-// import { apiRegister } from "@/test/services/user";
-// import { apiRegister } from "@/services/user";
+import { apiRegister } from "@/app/services/user";
 
 const Page: React.FC = () => {
   const [api, contextHolder] = notification.useNotification();

@@ -2,16 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { useCountAnimation } from "@/app/hooks/useGsapAnimation";
-// import { apiCourseCount } from "@/services/course";
-// import { apiEnrollmentCount } from "@/services/enrollment";
-// import { apiUserCount } from "@/services/user";
-import { BookOutlined, TeamOutlined, TrophyOutlined, StarOutlined } from "@ant-design/icons";
 import { apiCourseCount } from "@/app/services/course";
 import { apiEnrollmentCount } from "@/app/services/enrollment";
 import { apiUserCount } from "@/app/services/user";
-// import { apiCourseCount } from "@/test/services/course";
-// import { apiEnrollmentCount } from "@/test/services/enrollment";
-// import { apiUserCount } from "@/test/services/user";
+import { BookOutlined, TeamOutlined, TrophyOutlined, StarOutlined } from "@ant-design/icons";
 
 const Statistics = () => {
   const [courseCount, setCourseCount] = useState(0);

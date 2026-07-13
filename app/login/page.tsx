@@ -5,10 +5,8 @@ import { Button, Form, Input, notification } from "antd";
 import Breadcrumb from "../components/breadcrumb";
 import Link from "next/link";
 import { LockOutlined, UserOutlined } from "@ant-design/icons";
-// import { apiLogin } from "@/services/user";
+import { apiLogin } from "@/app/services/user";
 import { useSearchParams } from "next/navigation";
-import { apiLogin } from "../services/user";
-// import { apiLogin } from "@/test/services/user";
 
 const LoginContent: React.FC = () => {
   const [api, contextHolder] = notification.useNotification();

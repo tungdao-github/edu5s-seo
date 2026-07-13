@@ -1,7 +1,7 @@
 "use client";
 
-// import { apiCourseFeatured } from "@/services/course";
-// import { ICourseListItem } from "@/services/typings";
+import { apiCourseFeatured } from "@/app/services/course";
+import { ICourseListItem } from "@/app/services/typings";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
 import "swiper/css";
@@ -11,10 +11,6 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import dayjs from "dayjs";
 import { StarFilled, UserOutlined, ClockCircleOutlined, FireOutlined } from "@ant-design/icons";
-import { ICourseListItem } from "@/app/services/typings";
-import { apiCourseFeatured } from "@/app/services/course";
-// import { ICourseListItem } from "@/test/services/typings";
-// import { apiCourseFeatured } from "@/test/services/course";
 
 const quicksand = Quicksand({ subsets: ["latin"], weight: ["500", "600", "700"] });
 

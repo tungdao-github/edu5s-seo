@@ -1,20 +1,14 @@
 "use client";
 
 import { Suspense, useEffect, useState } from "react";
-// import { apiCourseList } from "@/services/course";
-// import { apiCategoryList } from "@/services/category";
-// import { ICourseListItem, ICategory } from "@/services/typings";
+import { apiCourseList } from "@/app/services/course";
+import { apiCategoryList } from "@/app/services/category";
+import { ICourseListItem, ICategory } from "@/app/services/typings";
 import Breadcrumb from "../components/breadcrumb";
 import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
 import { Empty, Pagination, Select, Spin } from "antd";
 import { StarFilled, UserOutlined, ClockCircleOutlined, FilterOutlined } from "@ant-design/icons";
-import { ICategory, ICourseListItem } from "../services/typings";
-import { apiCategoryList } from "../services/category";
-import { apiCourseList } from "../services/course";
-// import { ICategory, ICourseListItem } from "@/test/services/typings";
-// import { apiCategoryList } from "@/test/services/category";
-// import { apiCourseList } from "@/test/services/course";
 
 const LEVEL_LABEL = ["Cơ bản", "Trung cấp", "Nâng cao"];
 

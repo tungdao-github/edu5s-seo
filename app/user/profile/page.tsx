@@ -1,16 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-// import { apiUserProfile, apiUserUpdateProfile, apiUserChangeAvatar } from "@/services/user";
+import { apiUserProfile, apiUserUpdateProfile, apiUserChangeAvatar } from "@/app/services/user";
+import { IUser } from "@/app/services/typings";
 import Breadcrumb from "@/app/components/breadcrumb";
 import { Avatar, Button, DatePicker, Form, Input, notification, Radio, Spin, Tabs, Upload } from "antd";
 import { CameraOutlined, LockOutlined, MailOutlined, PhoneOutlined, UserOutlined } from "@ant-design/icons";
 import Link from "next/link";
 import dayjs from "dayjs";
-import { IUser } from "@/app/services/typings";
-import { apiUserChangeAvatar, apiUserProfile, apiUserUpdateProfile } from "@/app/services/user";
-// import { apiUserChangeAvatar, apiUserProfile, apiUserUpdateProfile } from "@/test/services/user";
-// import { IUser } from "@/test/services/typings";
 
 const Page: React.FC = () => {
   const [user, setUser] = useState<IUser | null>(null);
