@@ -52,7 +52,7 @@ export const Banner30DataSource = {
     className: 'banner3-text-wrapper',
     children: [
       { name: 'nameEn', className: 'banner3-name-en', children: 'Learn Anytime · Anywhere · Any Device' },
-      { name: 'slogan', className: 'banner3-slogan', children: 'Học Tập Không Giới Hạn', texty: true },
+      { name: 'slogan', className: 'banner3-slogan', children: 'Học Không Giới Hạn', texty: true },
       { name: 'name', className: 'banner3-name', children: 'Hơn 10.000 học viên đã thay đổi cuộc đời với Edu 5s' },
       { name: 'button', className: 'banner3-button', children: 'Đăng Ký Miễn Phí' },
       { name: 'time', className: 'banner3-time', children: '2024 / Việt Nam' },

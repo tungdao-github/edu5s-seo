@@ -13,8 +13,8 @@ class Banner extends React.PureComponent {
     const children = dataSource.textWrapper.children.map((item) => {
       const { name, texty, ...$item } = item;
       if (name.match('button')) {
-        return (
-          <Button type="primary" key={name} {...$item}>
+          return (
+              <Button type="primary" key={name}{...$item}>
             {item.children}
           </Button>
         );
@@ -22,8 +22,8 @@ class Banner extends React.PureComponent {
 
       return (
         <div key={name} {...$item}>
-          {texty ? (
-            <Texty type="mask-bottom">{item.children}</Texty>
+              {texty ? (
+                  <Texty type="mask-bottom">{item.children}</Texty>
           ) : (
             item.children
           )}
